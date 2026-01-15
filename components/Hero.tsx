@@ -74,8 +74,28 @@ export default function Hero() {
               className="text-lg text-gray-500"
             >
               Department of Computer Science & Engineering<br />
-              National Institute of Technology
+              National Institute of Technology, Hamirpur (H.P)
             </motion.p>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.7 }}
+              className="space-y-2 text-gray-600"
+            >
+              <p className="flex items-center space-x-2">
+                <span>📧</span>
+                <a href="mailto:dr.priyanka@nith.ac.in" className="hover:text-accent-purple transition-colors">
+                  dr.priyanka@nith.ac.in
+                </a>
+              </p>
+              <p className="flex items-center space-x-2">
+                <span>📞</span>
+                <a href="tel:+911972254424" className="hover:text-accent-purple transition-colors">
+                  +91-1972-254424
+                </a>
+              </p>
+            </motion.div>
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}

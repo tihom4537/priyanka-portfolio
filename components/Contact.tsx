@@ -68,8 +68,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-gray-500">Email</p>
-                  <a href="mailto:priyanka.rathee@nit.ac.in" className="text-gray-900 font-medium hover:text-accent-purple transition-colors">
-                    priyanka.rathee@nit.ac.in
+                  <a href="mailto:dr.priyanka@nith.ac.in" className="text-gray-900 font-medium hover:text-accent-purple transition-colors">
+                    dr.priyanka@nith.ac.in
                   </a>
                 </div>
               </motion.div>
@@ -87,7 +87,7 @@ export default function Contact() {
                 <div>
                   <p className="text-sm text-gray-500">Location</p>
                   <p className="text-gray-900 font-medium">
-                    National Institute of Technology
+                    National Institute of Technology, Hamirpur (H.P)
                   </p>
                 </div>
               </motion.div>
@@ -97,6 +97,23 @@ export default function Contact() {
                 className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg"
               >
                 <div className="w-12 h-12 bg-accent-green rounded-full flex items-center justify-center">
+                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <p className="text-sm text-gray-500">Phone</p>
+                  <a href="tel:+911972254424" className="text-gray-900 font-medium hover:text-accent-purple transition-colors">
+                    +91-1972-254424
+                  </a>
+                </div>
+              </motion.div>
+              
+              <motion.div
+                whileHover={{ scale: 1.05, x: 10 }}
+                className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg"
+              >
+                <div className="w-12 h-12 bg-accent-purple rounded-full flex items-center justify-center">
                   <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                   </svg>
@@ -111,27 +128,53 @@ export default function Contact() {
             </div>
 
             {/* Social Links */}
-            <div className="flex space-x-4 pt-4">
+            <div className="flex flex-wrap gap-4 pt-4">
               <motion.a
-                href="https://linkedin.com"
+                href="https://scholar.google.com/citations?hl=en&user=78gb3g8AAAAJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.2, rotate: 5 }}
+                className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors"
+                title="Google Scholar"
+              >
+                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/>
+                </svg>
+              </motion.a>
+              <motion.a
+                href="https://publons.com/researcher/4805095/dr-priyanka-rathee/"
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.2, rotate: 5 }}
+                className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors"
+                title="Publons"
+              >
+                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0L0 7l4 2.18v6.81L12 24l8-7.99V9.18L24 7 12 0zm0 8.99l6 3.09v4.81L12 20l-6-3.11v-4.81L12 8.99z"/>
+                </svg>
+              </motion.a>
+              <motion.a
+                href="https://orcid.org/0000-0003-2379-5646"
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.2, rotate: 5 }}
+                className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-green-600 transition-colors"
+                title="ORCID"
+              >
+                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm0 21.816c-5.414 0-9.816-4.402-9.816-9.816S6.586 2.184 12 2.184 21.816 6.586 21.816 12 17.414 21.816 12 21.816zm.051-3.314c-1.332 0-2.375-.741-2.375-2.043 0-1.302 1.043-2.043 2.375-2.043s2.375.741 2.375 2.043c0 1.302-1.043 2.043-2.375 2.043zm1.673-7.554c-.181-.226-.423-.34-.726-.34s-.545.114-.726.34c-.181.226-.272.498-.272.816s.091.59.272.816c.181.226.423.34.726.34s.545-.114.726-.34c.181-.226.272-.498.272-.816s-.091-.59-.272-.816z"/>
+                </svg>
+              </motion.a>
+              <motion.a
+                href="https://portfolios.nith.ac.in/index.php?/nith/dr-priyanka"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.2, rotate: 5 }}
                 className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors"
+                title="NIT Profile"
               >
-                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-              </motion.a>
-              <motion.a
-                href="https://github.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.2, rotate: 5 }}
-                className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-900 transition-colors"
-              >
-                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path fillRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clipRule="evenodd"/>
+                <svg className="w-5 h-5 text-gray-600 hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                 </svg>
               </motion.a>
             </div>
